@@ -1,5 +1,5 @@
 import { Wallet, Menu, Bell, User } from 'lucide-react'
-import { Button } from 'antd'
+import Button from '../shared/Button'
 
 interface HeaderProps {
   onMenuToggle?: () => void
@@ -13,11 +13,11 @@ export default function Header({ onMenuToggle }: HeaderProps) {
           {/* 로고 및 브랜드 */}
           <div className="flex items-center space-x-4">
             <Button
-              type="text"
+              variant="ghost"
               icon={<Menu size={20} />}
               onClick={onMenuToggle}
               className="lg:hidden"
-            />
+            ></Button>
             <div className="flex items-center space-x-2">
               <Wallet className="w-8 h-8 text-primary-600" />
               <span className="text-xl font-bold text-gray-900">SuperWallet</span>
@@ -43,15 +43,15 @@ export default function Header({ onMenuToggle }: HeaderProps) {
           {/* 우측 액션 버튼들 */}
           <div className="flex items-center space-x-3">
             <Button 
-              type="text" 
+              variant="ghost" 
               icon={<Bell size={20} />}
               className="text-gray-600 hover:text-primary-600"
-            />
+            ></Button>
             <Button 
-              type="text" 
+              variant="ghost" 
               icon={<User size={20} />}
               className="text-gray-600 hover:text-primary-600"
-            />
+            ></Button>
           </div>
         </div>
       </div>
